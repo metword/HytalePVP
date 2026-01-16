@@ -1,0 +1,7 @@
+{
+  "Group": "net.metword",
+  "Name": "Hytale Kit Plugin",
+  "Version": "0.0.1",
+  "Main": "net.metword.hytale.HytalePVP",
+  "IncludesAssetPack": true
+}
